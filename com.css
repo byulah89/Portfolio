@@ -305,6 +305,7 @@ header .project_name {
     width: 800px;
     height: 100%;
     overflow: auto;
+    background-color: white;
 }
 
 .pop .cont img {
