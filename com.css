@@ -231,9 +231,11 @@ header .project_list {
     cursor: pointer;
 }
 
+/*
 header .project_list:hover .project_name{
     display: block;
 }
+    */
 
 header .project_sub::after {
     content: '';
