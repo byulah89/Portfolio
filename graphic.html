@@ -12,7 +12,7 @@
 <body>
     <header>
         <div class="logo">
-            <h5><a href="hhttps://byulah89.github.io/Portfolio/graphic.html">PARK SO HYUN PORTFOLIO</a></h5>
+            <h5><a href="https://byulah89.github.io/Portfolio/graphic.html">PARK SO HYUN PORTFOLIO</a></h5>
         </div>
         <ul class="tab_menu">
             <li>
@@ -741,6 +741,15 @@
     $('.pop2 .bg').click(function () {
         $('.pop2').hide()
     })
+
+        $('.project_list').mouseenter(function () {
+        $('.project_name').stop().slideDown()
+    })
+
+       $('.project_name').mouseleave(function () {
+        $('.project_name').stop().slideUp()
+    })
+
 </script>
 
 </html>
