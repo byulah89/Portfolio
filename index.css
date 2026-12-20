@@ -725,6 +725,16 @@
     padding: 0;
 }
 
+.section .text2 .concept2 {
+    border-style: none;
+    background-color: transparent;
+    text-decoration: underline;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-family: 'Paperozi';
+    padding: 0;
+}
+
 .section .text2 .sb {
     border-style: none;
     background-color: transparent;
