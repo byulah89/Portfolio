@@ -37,7 +37,7 @@
                 </ul>
             </li>
             <li>
-                <h5><a href="#s9">Graphic Design</a></h5>
+                <h5><a href="https://byulah89.github.io/Portfolio/graphic.html" target="_blank">Graphic Design</a></h5>
             </li>
             <li>
                 <h5><a href="#s10">Career</a></h5>
@@ -297,7 +297,7 @@
                 <div class="text2">
                     <p class="summary">기존 메인에 무분별하게 나열되어 있는 굿즈들을 섹션 카테고리별로 정리하여 배치하였으며,
                         굿즈 썸네일의 크기를 키우고, Max-width를 와이드하게 늘린 풀와이드레이아웃으로 정확한 정보전달 및 엔터사의 트렌디한 ··· </p>
-                    <p class="tool">
+                    <p class="tool_sbx">
                         FIGMA / Photoshop
                     </p>
                     <!--<p><button class="concept">기획안 자세히보기</button></p>-->
@@ -332,10 +332,10 @@
                     <p class="tool">
                         HTML5 / CSS3 / JQUERY / Photoshop / Illustrator
                     </p>
-                    <!--<p><button class="concept">기획안 자세히보기</button></p>-->
+                    <p><button class="concept2">기획안 자세히보기</button></p>
                 </div>
                 <div class="btn-group">
-                    <a href="연결주소" class="btn" target="_blank">피그마 프로토타입</a>
+                    <!--20261221 피그마버튼 삭제<a href="연결주소" class="btn" target="_blank">피그마 프로토타입</a>-->
                     <a href="https://beerbrewery2609.netlify.app/" class="btn" target="_blank">퍼블리싱</a>
                 </div>
             </div>
@@ -361,7 +361,7 @@
                     <p class="summary">모바일에 특화된 웹사이트 구조로 PC로 확인 시에 사용자가 느끼는 어색함과 불편함을 해결하기 위해
                         PC버전을 와이드하게 리뉴얼 하여 디자인 하였습니다.
                     </p>
-                    <p class="tool">
+                    <p class="tool_sbx">
                         CAFE24 / HTML5 / CSS3 / JQUERY / SWIPPER / Photoshop / Illustrator
                     </p>
                     <!--<p><button class="concept">기획안 자세히보기</button></p>-->
@@ -500,6 +500,18 @@
             <img src="img/웹사이트/nonfiction_sb.png" alt="">
         </div>
     </div>
+
+       <div class="pop2"> <!--포지션 fixed로 쓰기-->
+        <div class="bg">
+            <div class="x-btn">
+                <div class="line line1"></div>
+                <div class="line line2"></div>
+            </div>
+        </div>
+        <div class="cont2">
+            <img src="img/웹사이트/MOD Brewery sb.jpg" alt="">
+        </div>
+    </div>
 </body>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.js"></script>
@@ -535,8 +547,12 @@
         });
     });
 
-    $('.project_list').click(function () {
-        $('.project_name').toggle()
+    $('.project_list').mouseenter(function () {
+        $('.project_name').stop().slideDown()
+    })
+
+       $('.project_list').mouseleave(function () {
+        $('.project_name').stop().slideUp()
     })
 
 
@@ -630,6 +646,22 @@
             e.stopPropagation()
         })
     })
+
+
+    $('.pop2 .bg').click(function () {
+        $('.pop2').hide()
+        $('body').off('mousewheel')
+    })
+
+
+    $('.concept2').click(function () {
+        $('.pop2').show()
+        $('body').on('mousewheel', function (e) {
+            e.preventDefault()
+            e.stopPropagation()
+        })
+    })
+
 
 </script>
 

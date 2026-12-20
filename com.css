@@ -231,6 +231,10 @@ header .project_list {
     cursor: pointer;
 }
 
+header .project_list:hover .project_name{
+    display: block;
+}
+
 header .project_sub::after {
     content: '';
     display: block;
@@ -271,7 +275,7 @@ header .project_name {
     display: none;
 }
 
-/*팝업*/
+/*팝업1*/
 
 .pop {
     position: fixed;
@@ -310,3 +314,46 @@ header .project_name {
 .pop {
     display: none;
 }
+
+
+/*팝업2*/
+
+.pop2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+}
+
+.pop2 .bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.pop2 .cont2 {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    width: 800px;
+    height: 100%;
+    overflow: auto;
+}
+
+.pop2 .cont img {
+    width: 100%;
+    display: block;
+}
+
+/*초기값*/
+.pop {
+    display: none;
+}
+
+
