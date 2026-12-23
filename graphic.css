@@ -114,6 +114,10 @@ header {
     border-right: 1px solid #8F1D14;
 }
 
+.right .event .section-title{
+    border-top: 1px solid #8F1D14;
+}
+
 
 .right .btl .section-title {
     margin-top: 80px;
@@ -131,6 +135,10 @@ header {
 .right .container .item {
     border-right: 1px solid #8F1D14;
     box-sizing: border-box;
+}
+
+.right .card .container .item:last-child{
+    border-bottom:none;
 }
 
 .right .container .text-box {
