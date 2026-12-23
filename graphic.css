@@ -23,7 +23,7 @@ header {
 
 }
 
-.aa{
+.aa {
     position: absolute;
     top: -82px;
 }
@@ -98,7 +98,7 @@ header {
     color: #8F1D14;
 }
 
-.right .section-title h4{
+.right .section-title h4 {
     color: #8F1D14;
 }
 
@@ -109,6 +109,7 @@ header {
     flex-direction: column;
     justify-content: center;
     box-sizing: border-box;
+    border-top: 1px solid #8F1D14;
     border-bottom: 1px solid #8F1D14;
     border-right: 1px solid #8F1D14;
 }
