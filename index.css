@@ -613,9 +613,58 @@
 
 
 
+/*섹션별 인디케이트*/
+
+.swiper-slide .text-box .indi{
+    margin-bottom: 20px;
+}
+
+.swiper-slide .text-box .indi p{
+    color: #8F1D14;
+    font-weight: 800;
+    font-size:18px;
+}
+
+.swiper-slide .text-box .indi span{
+    color: #8F1D14;
+    font-weight: 500;
+    font-size:14px;
+    opacity: 0.5;
+}
 
 
 
+/*20261224_웹사이트 디자인 슬라이드 수정*/
+
+.swiper-slide:after{
+    content: none;
+}
+
+
+/*프로그래스바 하단에 위치*/
+.swiper-pagination-horizontal { 
+    top: 95% !important;
+    max-width:30% !important;
+    height: 3px !important;
+    margin-left: 700px;
+    margin-right: 700px;
+}
+
+
+.swiper-pagination-progressbar-fill{
+    background-color: #8F1D14 !important;
+}
+
+/* 양옆(비활성) 슬라이드 스타일 */
+.swiper-slide {
+  opacity: 0.4; /* 원하는 투명도 값 (0 ~ 1) */
+  transition: opacity 0.3s ease; /* 부드러운 전환 효과 */
+}
+
+/* 가운데(활성) 슬라이드 스타일 */
+.swiper-slide-active {
+  opacity: 1;
+}
 
 
 

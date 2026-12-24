@@ -28,7 +28,7 @@
             </li>
             <li class="project_list">
                 <h5><a href="#s3">Web Project</a></h5>
-               <!-- <ul class="project_name">
+                <!-- <ul class="project_name">
                     <li class="project_sub"><a href="#s4">GRANDLINE</a></li>
                     <li class="project_sub"><a href="#lememe">LEMEME</a></li>
                     <li class="project_sub"><a href="#s5">NONFICTION</a></li>
@@ -188,6 +188,9 @@
                 <div class="swiper-slide section4 indexs">
                     <!--웹프로젝트1-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>01<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -222,6 +225,9 @@
                 <div class="swiper-slide section3 indexs">
                     <!--웹프로젝트2-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>02<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -260,6 +266,9 @@
                 <div class="swiper-slide section5 indexs">
                     <!--웹프로젝트3-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>03<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -292,6 +301,9 @@
                 <div class="swiper-slide section6 indexs">
                     <!--웹프로젝트4-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>04<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -323,6 +335,9 @@
                 <div class="swiper-slide section7 indexs">
                     <!--웹프로젝트5-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>05<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -355,6 +370,9 @@
                 <div class="swiper-slide section8 indexs">
                     <!--웹프로젝트6-->
                     <div class="text-box">
+                        <div class="indi">
+                            <p>06<span> / 06</span></p>
+                        </div>
                         <div class="text1">
                             <h6>renewal design</h6>
                             <h6>publishing</h6>
@@ -533,17 +551,17 @@
 
         panel.addEventListener('wheel', (event) => {
             if (keepInPanel(event.deltaY)) event.stopPropagation();
-        }, { passive: true });
+        }, {passive: true});
 
         let touchStartY = 0;
         let touchStartScroll = 0;
         panel.addEventListener('touchstart', (event) => {
             touchStartY = event.touches[0].clientY;
             touchStartScroll = panel.scrollTop;
-        }, { passive: true });
+        }, {passive: true});
         panel.addEventListener('touchmove', (event) => {
             if (keepInPanel(touchStartY - event.touches[0].clientY, touchStartScroll)) event.stopPropagation();
-        }, { passive: true });
+        }, {passive: true});
 
         panel.addEventListener('keydown', (event) => {
             if (event.target !== panel) return;
@@ -572,7 +590,7 @@
             origin.item?.classList.remove('is-cover-visible');
         },
         afterLoad: function (a, b) {            //afterLoad는 특정 세션으로 스크롤 이동이 완료된 직후 라는 뜻
-            b.item.querySelector('.panel-scroll')?.focus({ preventScroll: true });
+            b.item.querySelector('.panel-scroll')?.focus({preventScroll: true});
             b.item.classList.toggle('is-cover-visible', b.item.classList.contains('section9'));
             if (b.index == 1) {           //휠 순번 1에 있을 때
                 넘버함수1(70, 3000)   //넘버함수 실행
@@ -589,53 +607,53 @@
     });
 
     function 넘버함수1(목표치, 동작시간) {
-        $('.color1').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color1').animate({width: 목표치 + '%'}, 동작시간)
         $('.num1').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num1').text(0) },
-                step: function () { $('.num1').text(Math.floor(this.val)) },
-                complete: function () { $('.num1').text(목표치) },
+                start: function () {$('.num1').text(0)},
+                step: function () {$('.num1').text(Math.floor(this.val))},
+                complete: function () {$('.num1').text(목표치)},
             }
         )
     }
 
     function 넘버함수2(목표치, 동작시간) {
-        $('.color2').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color2').animate({width: 목표치 + '%'}, 동작시간)
         $('.num2').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num2').text(0) },
-                step: function () { $('.num2').text(Math.floor(this.val)) },
-                complete: function () { $('.num2').text(목표치) },
+                start: function () {$('.num2').text(0)},
+                step: function () {$('.num2').text(Math.floor(this.val))},
+                complete: function () {$('.num2').text(목표치)},
             }
         )
     }
 
     function 넘버함수3(목표치, 동작시간) {
-        $('.color3').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color3').animate({width: 목표치 + '%'}, 동작시간)
         $('.num3').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num3').text(0) },
-                step: function () { $('.num3').text(Math.floor(this.val)) },
-                complete: function () { $('.num3').text(목표치) },
+                start: function () {$('.num3').text(0)},
+                step: function () {$('.num3').text(Math.floor(this.val))},
+                complete: function () {$('.num3').text(목표치)},
             }
         )
     }
 
     function 넘버함수4(목표치, 동작시간) {
-        $('.color4').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color4').animate({width: 목표치 + '%'}, 동작시간)
         $('.num4').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num4').text(0) },
-                step: function () { $('.num4').text(Math.floor(this.val)) },
-                complete: function () { $('.num4').text(목표치) },
+                start: function () {$('.num4').text(0)},
+                step: function () {$('.num4').text(Math.floor(this.val))},
+                complete: function () {$('.num4').text(목표치)},
             }
         )
     }
@@ -643,15 +661,15 @@
     var swiper = new Swiper('.mySwiper', {
         slidesPerView: 'auto',
         centeredSlides: true,
-        spaceBetween: 30,
+        spaceBetween: 0,
         loop: true,
-        speed:600,
+        speed: 600,
         grabCursor: true,
         pagination: {
             el: '.swiper-pagination',
+            type: 'progressbar',
         },
     });
-
 
 
     $('.pop .bg').click(function () {
